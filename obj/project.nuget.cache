@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "kG8Hr2gnNFA=",
+  "success": true,
+  "projectFilePath": "C:\\Restore\\Restore.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\medo9\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.9\\microsoft.aspnetcore.openapi.9.0.9.nupkg.sha512",
+    "C:\\Users\\medo9\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
